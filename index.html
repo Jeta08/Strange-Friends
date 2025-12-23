@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1><b>Strange Friends</b></h1>
+
+    <div class="filters">
+
+    <input type="text" id="searchInput" placeholder="Search by name..." class="hidden">
+
+    <select id="citySelect" class="hidden">
+        <option value="all">All Cities</option>
+
+    </select>
+    </div>
+
+<p id="statusText"></p>
+<div id="usersBox"></div>
+
+<div id='modalOverlay' class='hidden'>
+<div id="modal">
+<button id="closeModal">X</button>
+
+<h2 id='modalName'></h2>
+
+
+<p><b>Username:</b> <span id="modalUsername"></span></p>
+<p><b>Email:</b> <span id="modalEmail"></span></p>
+<p><b>Phone:</b> <span id="modalPhone"></span></p>
+<p><b>Website:</b> <span id="modalWebsite"></span></p>
+<p><b>Company:</b> <span id="modalCompany"></span></p>
+<p><b>City:</b> <span id="modalCity"></span></p>
+
+<h3>Recent Posts</h3>
+<ul id="postsList"></ul>
+</div>
+</div>
+
+<script src="index.js"></script>
+
+
+</body>
+</html>
